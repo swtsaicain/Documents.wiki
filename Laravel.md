@@ -4,10 +4,17 @@
 ```composer global require "laravel/installer"```
 * 建立專案  
 ```laravel new blog```
-* 編輯頁面路由檔 routes/web.php，在最下方加入設定  
-```
+* 運行 Laravel
+  * 進入 blog 資料夾
+  * 啟動 php 內建開發伺服器  
+```php artisan serve```
+* 路由 Routing
+    * 編輯頁面路由檔 routes/web.php，在最下方加入設定  
+``` haxe
 Route::get('users', function()
 {
     return 'Users!';
 });
-```
+```  
+    * 在網址後加上 /users，就會看到頁面顯示 Users!
+* 

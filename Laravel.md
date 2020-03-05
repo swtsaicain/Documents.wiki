@@ -19,4 +19,32 @@ Route::get('users', function()
 });
 ```  
     * 在網址後加上 /users，就會看到頁面顯示 Users!
-* 
+* 建立視圖
+  * 視圖存放位置: ```resources/views```
+  * 建立 layout.blade.php  
+``` haxe 
+<html>
+    <body>
+        <h1>Laravel Quickstart</h1>
+
+        @yield('content')
+    </body>
+</html>
+```  
+  * 建立 users.blade.php  
+``` haxe
+@extends('layout')
+
+@section('content')
+    Users!
+@stop
+```  
+  * 修改路由 routes/web.php，加入以下路由設定  
+``` haxe
+Route::get('users', function()
+{
+    return View::make('users');
+});
+```
+  * 開啟以下網址即可看到剛建立的頁面  
+```http://127.0.0.1:8000/users```

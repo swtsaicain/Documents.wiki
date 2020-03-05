@@ -10,3 +10,9 @@
 ```@FOR /f "tokens=*" %i IN ('docker-machine env xxx') DO @%i```
 * 列出可用的 docker host vm  
 ```docker-machine ls```
+* 取得 docker host vm 的連線 ip  
+```docker-machine ip xxx```
+* 啟動 machine  
+```docker-machine start xxx```
+* 停止 machine  
+```docker-machine stop xxx```

@@ -6,5 +6,7 @@
 ```docker-machine rm xxx```
 * 取得連線此 docker host 的環境變數設定指令  
 ```docker-machine env xxx```
+* 設定連接某個 docker host vm，等同於執行docker env回傳之設定資訊  
+```@FOR /f "tokens=*" %i IN ('docker-machine env xxx') DO @%i```
 * 列出可用的 docker host vm  
 ```docker-machine ls```

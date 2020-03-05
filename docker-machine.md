@@ -16,3 +16,5 @@
 ```docker-machine start xxx```
 * 停止 machine  
 ```docker-machine stop xxx```
+
+* 各指令若需指定 machine name，在不指定的情況下，其預設 machine name 為 default。
